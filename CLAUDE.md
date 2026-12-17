@@ -7,6 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 Single-page Spanish landing site for "Fundación Social Manos Amigas ISEL", a children's development and prevention foundation. It is plain static HTML and CSS: no build step, package manager, linter, or tests. Open `index.html` in a browser, or serve the folder with `npx serve .`.
 
 - `index.html`: all content, in Spanish. Sections are Inicio, Prevenir jugando, Misión, Objetivos (including Proyecto Sueños), Cómo nos sostenemos, and Contacto with the social links.
+- `404.html`: custom not-found page for Cloudflare Pages (without it, Pages serves `index.html` with a 200 for unknown URLs). It uses root-absolute paths because it is served from any URL, and it is `noindex`.
 - `sitemap.xml` and `robots.txt`: for Google Search Console. The production URL is https://fundacionsocialmanosamigasisel.org/. Update `lastmod` in the sitemap when content changes. `index.html` also carries the canonical URL, Open Graph/Twitter tags, and an NGO JSON-LD block (including the social profiles in `sameAs`); keep them in sync with the page copy and links.
 - `styles.css`: all styling. Brand colors are CSS variables in `:root`, sampled from the logo.
 - `assets/origin/`: the original logo PNGs (`LOGO ISEL_*`, about 1 MB each). They are sources only: the page must not load them, and `robots.txt` blocks the folder. Don't regenerate them.
