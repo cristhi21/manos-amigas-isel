@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/origin/
+
+Sitemap: https://fundacionsocialmanosamigasisel.org/sitemap.xml

@@ -1,0 +1,12 @@
+# Original logo sources (not used by the page)
+assets/origin/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/settings.local.json
