@@ -1,0 +1,4 @@
+.assetsignore
+.gitignore
+CLAUDE.md
+wrangler.jsonc
